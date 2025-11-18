@@ -11,7 +11,7 @@ public class EstekakEtaScrumAzalpena {
                 " rola taldeko bilerak organizatzea da, hau da sprint reviewak, lider\n rola du Scrum masterrak.\n" +
                 "- Developer team-a aplikazioa sortzen duen talde osoa da, hau da klienteak eskatzen duen gauzan\n" +
                 "lanean ari den jende guztia. \n - Eta azkenik kliente finala egongo zen, hau aplikazioaren eskaera\n" +
-                "egiten duen pertsona da.");
+                "egiten duen pertsona da.Github esteka:https://github.com/ikpgarrastazu25-creator/froga-jasoa-1-ebal-pablo-garrastazu");
     }
 
 }
